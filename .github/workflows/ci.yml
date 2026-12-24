@@ -16,9 +16,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: burin-labs/harn/.github/actions/setup-harn@0f4c441cd7b062537a7eb607f120725eb6bf5019
+      - uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
-          version: 0.10.167
+          version: 0.10.205
       - name: Exercise the original deployed checkpoint through the installed public CLI
         env:
           GH_TOKEN: ${{ github.token }}
@@ -37,9 +37,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: burin-labs/harn/.github/actions/setup-harn@0f4c441cd7b062537a7eb607f120725eb6bf5019
+      - uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
-          version: 0.10.167
+          version: 0.10.205
       - name: Install the attested controller and release consumer
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,9 +65,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: burin-labs/harn/.github/actions/setup-harn@0f4c441cd7b062537a7eb607f120725eb6bf5019
+      - uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
-          version: 0.10.167
+          version: 0.10.205
       - name: Install the attested observer with protected configuration
         env:
           GH_TOKEN: ${{ github.token }}
@@ -88,9 +88,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: burin-labs/harn/.github/actions/setup-harn@0f4c441cd7b062537a7eb607f120725eb6bf5019
+      - uses: burin-labs/harn/.github/actions/setup-harn@f265f94b2a9218fd627069a0b6d6af570446da67
         with:
-          version: 0.10.167
+          version: 0.10.205
       - name: Install the pinned packed product and its consumer
         env:
           GH_TOKEN: ${{ github.token }}
